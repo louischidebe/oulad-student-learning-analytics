@@ -25,19 +25,19 @@ OULAD records 32,593 course registrations (about 28.8K distinct students) across
 
 **1. Outcomes.** Registrations, withdrawals and withdrawal rate, with withdrawal rate and registrations by course run, registrations by age band, final result and region.
 
-![Outcomes page](images/outcomes.png)
+![Outcomes page](images/outcomes.jpg)
 
 **2. Engagement.** When students withdraw, how early engagement relates to withdrawal, and weekly clicks by outcome.
 
-![Engagement page](images/engagement.png)
+![Engagement page](images/engagement.jpg)
 
 **3. Assessments.** Submission rate and average score by outcome and by course run.
 
-![Assessments page](images/assessments.png)
+![Assessments page](images/assessments.jpg)
 
 **4. Support.** Which student groups have the most students who withdrew or failed.
 
-![Support page](images/support.png)
+![Support page](images/support.jpg)
 
 Module and presentation slicers are synced across pages 1-3, and each page has a reset button. The cards on the first three pages show whether the current selection is above or below the all-course figure.
 
@@ -175,10 +175,10 @@ oulad-student-learning-analytics/
 │   └── student_learning_analytics.pbix
 │
 └── images/
-    ├── outcomes.png
-    ├── engagement.png
-    ├── assessments.png
-    └── support.png
+    ├── outcomes.jpg
+    ├── engagement.jpg
+    ├── assessments.jpg
+    └── support.jpg
 ```
 
 ## Credits
