@@ -124,12 +124,13 @@ Clicks also differ by outcome: Distinction and Pass students click more per acti
 
 **Power BI**
 - `courses` is the central table, linked one-to-many (single direction) to each export table, so the module and presentation slicers filter everything.
+- Average scores are calculated using submitted assessments with recorded scores. Missing scores are excluded rather than treated as zero. Submission rates are calculated using the number of recorded submissions against the number of eligible assessments due.
 - Rates are measures such as withdrawal rate = withdrawals ÷ registrations. Comparisons with the overall figure remove filters, for example:
 
 ```
 Submission rate diff = [Submission rate] - CALCULATE([Submission rate], REMOVEFILTERS())
 ```
-(images/filtering.png)
+![Filtering](images/filtering.png)
 
 ---
 
@@ -180,7 +181,7 @@ oulad-student-learning-analytics/
     ├── engagement.jpg
     ├── assessments.jpg
     ├── support.jpg
-    └── filter.png
+    └── filtering.png
 ```
 
 ## Credits
