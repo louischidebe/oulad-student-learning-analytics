@@ -348,10 +348,3 @@ SELECT DISTINCT region
 FROM studentInfo
 ORDER BY region;
 
-
-SELECT sv.code_module, sv.code_presentation,
-CONCAT(sv.code_module, '-', sv.code_presentation) AS course_key,
-si.final_result,
-(SELECT AVERAGE(sv.sum_click) FROM studentVle sv GROUP BY sv.id_student)
-FROM studentVle sv LEFT JOIN studentInfo si USING (code_module, code_presentation, id_student)
-GROUP BY code_module, code_presentation, final_result;
