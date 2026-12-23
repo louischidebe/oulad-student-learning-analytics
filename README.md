@@ -35,7 +35,7 @@ OULAD records 32,593 course registrations (about 28.8K distinct students) across
 
 ![Assessments page](images/assessments.jpg)
 
-**4. Support.** Which student groups have the most students who withdrew or failed.
+**4. Support.** Which student groups have the most registrations who withdrew or failed.
 
 ![Support page](images/support.jpg)
 
