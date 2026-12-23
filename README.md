@@ -70,7 +70,7 @@ Course runs rank differently on submission and on score: the AAA runs have the h
 **Which student groups might need additional support?**
 Using "struggling" to mean withdrawn or failed (52.8% overall), I ranked groups by how many more struggling students they have than the overall rate would predict. Groups under 200 registrations are excluded.
 
-| Group | Registrations | Struggling | Extra struggling students |
+| Group | Registrations | Struggling | Extra struggling registrations |
 |---|---|---|---|
 | Education lower than A level | 13,158 | 61.2% | 1,099 |
 | Age 0-35 | 22,944 | 55.0% | 498 |
@@ -110,7 +110,7 @@ Clicks also differ by outcome: Distinction and Pass students click more per acti
 
 **SQL (MySQL)**
 - Loaded each CSV with `LOAD DATA LOCAL INFILE`. The files use quoted values and Windows line endings, and blank values were converted to `NULL` with `NULLIF`.
-- Used CTEs, `LEFT JOIN`s with date filters in the join condition, conditional aggregation (`SUM(final_result = 'Withdrawn')`), `CASE` bucketing, `UNION ALL` to compare many groupings in one query, and window functions.
+- Used CTEs, `LEFT JOIN`s with date filters in the join condition, conditional aggregation (`SUM(final_result = 'Withdrawn')`), `CASE` bucketing and `UNION ALL` to compare many groupings in one query.
 - Aggregated the 10.7 million click rows in SQL, then exported small tables to CSV for Power BI.
 
 **Analysis decisions**
