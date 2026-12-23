@@ -129,6 +129,7 @@ Clicks also differ by outcome: Distinction and Pass students click more per acti
 ```
 Submission rate diff = [Submission rate] - CALCULATE([Submission rate], REMOVEFILTERS())
 ```
+(images/filtering.png)
 
 ---
 
@@ -178,7 +179,8 @@ oulad-student-learning-analytics/
     ├── outcomes.jpg
     ├── engagement.jpg
     ├── assessments.jpg
-    └── support.jpg
+    ├── support.jpg
+    └── filter.png
 ```
 
 ## Credits
